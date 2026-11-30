@@ -4,50 +4,63 @@ export const starterFiles = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <style>
-      div {
-        text-align: center;
-      }
-      li {
-        list-style: none;
-      }
-      ul {
-        text-align: center;
-        padding-left: 0;
-      }
-      #message2 {
-        margin: 0;
-        height: 50px;
+    <title>20261130</title>
+<style>
+      body {
         display: flex;
+        flex-direction: column;
         justify-content: center;
         align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+      #question-1,
+      #question-2 {
+        text-align: center;
+      }
+      #question-2 {
+        margin-top: 20px;
+      }
+      p {
+        margin-top: 0;
+        margin-bottom: 0px;
       }
     </style>
   </head>
-  <body>
-    <div>
-      <p>すきなたべもの</p>
-      <ul>
-        <li></li>
-        <li></li>
-        <li></li>
-      </ul>
-      <!-- ボタンidをついか -->
-      <button id="japan">にほんのたべもの</button>
-      <button id="world">せかいのたべもの</button>
+<body>
+    <h3>STEP-23</h3>
+    <div id="question-1">
+      <img src="fujisan.png" width="200" height="100" />
+      <p>⓵にほんでいちばんたかい山は？</p>
+      <!-- 答えのIDをつくる -->
+      <input type="text" size="15" />
+      <!-- ボタンIDをつくる -->
+      <button>check</button>
     </div>
+
+    <div id="question-2">
+      <p>⓶こうにゅうするくだものをえらんでください。</p>
+      <!-- formのIDをつくる -->
+      <form>
+        <input type="checkbox" />りんご <input type="checkbox" />おれんじ
+        <input type="checkbox" />ぶどう
+      </form>
+      <!-- 合計金額のIDをつくる -->
+      <p>合計金額: <span>0</span>円</p>
+    </div>
+
     <script>
-      // はいれつをさくせい
-      let food1 = ["おすし", "うどん", "らーめん"];
-      let food2 = ["pizza", "burger", "sushi"];
-      // ボタンをおしたときのイベントを２個つくる
+      //buttonのIDを取得
 
-      // idを取得
+      // 答えのIDを取得(イベントリスナーで関数をよびだす)
 
-      // かんすうをつくる
+      //呼び出される関数
+
+      //formのIDを取得(イベントリスナーで関数をよびだす)
+
+      //呼び出される関数
     </script>
   </body>
 </html>
-`
+`,
 };
