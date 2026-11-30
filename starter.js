@@ -4,8 +4,8 @@ export const starterFiles = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>20261130</title>
-<style>
+    <title>Document</title>
+    <style>
       body {
         display: flex;
         flex-direction: column;
@@ -27,7 +27,7 @@ export const starterFiles = {
       }
     </style>
   </head>
-<body>
+  <body>
     <h3>STEP-23</h3>
     <div id="question-1">
       <img src="fujisan.png" width="200" height="100" />
@@ -62,5 +62,5 @@ export const starterFiles = {
     </script>
   </body>
 </html>
-`,
+`
 };
