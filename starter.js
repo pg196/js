@@ -1,6 +1,7 @@
 export const starterFiles = {
-  "index.html": `<!doctype html>
-<html lang="ja">
+  "index.html": `<!-- step24 select valueの箇所 -->
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,50 +15,33 @@ export const starterFiles = {
         height: 100vh;
         margin: 0;
       }
-      #question-1,
-      #question-2 {
-        text-align: center;
-      }
-      #question-2 {
-        margin-top: 20px;
-      }
-      p {
-        margin-top: 0;
-        margin-bottom: 0px;
-      }
     </style>
   </head>
   <body>
-    <h3>STEP-23</h3>
-    <div id="question-1">
-      <p>⓵にほんでいちばんたかい山は？</p>
-      <!-- 答えのIDをつくる -->
-      <input type="text" size="15" />
-      <!-- ボタンIDをつくる -->
-      <button>check</button>
-    </div>
-
-    <div id="question-2">
-      <p>⓶こうにゅうするくだものをえらんでください。</p>
-      <!-- formのIDをつくる -->
-      <form>
-        <input type="checkbox" />りんご <input type="checkbox" />おれんじ
-        <input type="checkbox" />ぶどう
+    <h3>STEP-24</h3>
+    <div>
+      <form id="bg-form">
+        <label><input type="radio" name="bgcolor" value="#FFFFFF" />しろ</label>
+        <label><input type="radio" name="bgcolor" value="#FF0000" />あか</label>
+        <label
+          ><input type="radio" name="bgcolor" value="#00FF00" />みどり</label
+        >
+        <label><input type="radio" name="bgcolor" value="#0000FF" />あお</label>
       </form>
-      <!-- 合計金額のIDをつくる -->
-      <p>合計金額: <span>0</span>円</p>
     </div>
 
     <script>
-      //buttonのIDを取得
+      let bgForm = document.getElementById("bg-form");
+      bgForm.addEventListener("change", changeColor);
 
-      // 答えのIDを取得(イベントリスナーで関数をよびだす)
-
-      //呼び出される関数
-
-      //formのIDを取得(イベントリスナーで関数をよびだす)
-
-      //呼び出される関数
+      function changeColor() {
+        let radio = document.querySelectorAll("form input");
+        for (let i = 0; i < radio.length; i++) {
+          if (radio[i].checked === true) {
+            document.body.style.backgroundColor = radio[i].value;
+          }
+        }
+      }
     </script>
   </body>
 </html>
